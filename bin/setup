@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+umask 077
+command -v openssl >/dev/null
+if [ ! -s .demo.env ]; then
+  {
+    echo "APP_KEY=base64:$(openssl rand -base64 32)"
+    echo "POSTGRES_PASSWORD=$(openssl rand -hex 24)"
+    echo "DEMO_PASSWORD=$(openssl rand -hex 10)"
+  } > .demo.env
+fi
+docker compose --env-file .demo.env up --build -d --wait
+echo "Open http://localhost:8000 and sign in as agent@example.test"
+echo "Local credentials are in .demo.env (DEMO_PASSWORD)."

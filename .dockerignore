@@ -1,0 +1,14 @@
+.git
+.github
+.env*
+*.log
+vendor
+node_modules
+database/*.sqlite*
+storage/logs/*
+storage/framework/**/*
+bootstrap/cache/*.php
+tests
+docs
+.phpunit*
+.demo.env

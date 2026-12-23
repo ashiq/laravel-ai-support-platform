@@ -1,0 +1,47 @@
+{
+    "articles": [
+        {
+            "title": "Annual billing and refunds",
+            "body": "Annual plans qualify for a full refund within 14 days of renewal. Send the invoice number to billing for review. Approved refunds return to the original payment method in 5–10 business days."
+        },
+        {
+            "title": "Workspace invitations",
+            "body": "Invitation links expire after 48 hours. A workspace owner can open Settings → Members and choose Resend invitation. Only the newest link will work."
+        },
+        {
+            "title": "Downloading invoices",
+            "body": "Owners can download a PDF invoice under Settings → Billing → Invoice history. Select a month and choose Download PDF."
+        },
+        {
+            "title": "Data export",
+            "body": "Workspace owners can request a CSV export from Settings → Data. The download link expires after 24 hours."
+        }
+    ],
+    "tickets": [
+        {
+            "customer": "Nora Ellis",
+            "subject": "Annual renewal refund",
+            "question": "Hi, our annual plan renewed three days ago. We switched to a different tool and forgot to cancel. Can we get a refund? How long will it take?"
+        },
+        {
+            "customer": "Isaac Hall",
+            "subject": "Invitation link expired",
+            "question": "My workspace invitation link expired. Can the owner resend it?"
+        },
+        {
+            "customer": "Elena Park",
+            "subject": "Missing invoice PDF",
+            "question": "Where can I download our invoice PDF for last month?"
+        },
+        {
+            "customer": "Sam Rivera",
+            "subject": "Custom training",
+            "question": "Do you offer in-person workshops in Austin next spring?"
+        },
+        {
+            "customer": "Priya Roy",
+            "subject": "CSV export",
+            "question": "How do I request a CSV export of our workspace data?"
+        }
+    ]
+}
